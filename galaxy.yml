@@ -1,0 +1,12 @@
+---
+namespace: nhqml
+name: collection
+version: 1.0.0
+
+readme: README.md
+description: Just a really really basic Ansible collection
+
+authors:
+  - Kenji 'Nhqml' Gaillac
+
+license_file: LICENSE
